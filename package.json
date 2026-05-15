@@ -1,0 +1,13 @@
+{
+  "name": "algebra-expression-validator",
+  "version": "0.1.0",
+  "description": "Validate human-readable algebraic expressions (+, -, *, /, parentheses, uppercase variables, non-negative integers).",
+  "type": "module",
+  "main": "./index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "jsep": "^1.4.0"
+  }
+}
